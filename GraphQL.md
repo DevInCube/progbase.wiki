@@ -1,8 +1,12 @@
+## Встановлення
+
 Встановити пакети:
 
 ```
 npm install graphql graphql-tools graphql-server-express -S
 ```
+
+## Базова схема
 
 Створити 3 основні файли:
 
@@ -92,4 +96,41 @@ app.use('/graphql', bodyParser.json(), gqlse.graphqlExpress({
 app.use('/graphiql', gqlse.graphiqlExpress({
   endpointURL: '/graphql'
 }));
+```
+
+## Авторизація
+
+Резолвери можуть приймати третім параметром контекст - довільний об'єкт, який можна налаштувати при визначенні точки доступу до GraphQL:
+
+```js
+app.use('/graphql',
+	auth.checkGraphQLBasicAuth,  // якщо присутня базова авторизація, додасть поле user до req
+	bodyParser.json(),
+	gqlse.graphqlExpress(req => ({
+		schema,
+		context: { user: req.user },
+	})));
+```
+
+Новий тип, що потребує авторизації:
+
+```
+type User {
+  username: String!,
+  fullname: String
+}
+```
+
+Резолвер:
+
+```js
+const resolveFunctions = {
+    Query: {
+	user(_, __, ctx) {
+		return (ctx.user) ? Promise.resolve(ctx.user) : Promise.reject({"message": "Requires authentication"});
+	},
+      //...
+    }
+    // ...
+}
 ```
