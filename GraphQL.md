@@ -142,3 +142,17 @@ const resolveFunctions = {
 ```
 http://localhost:3000/graphql?query={user{username,fullname}}
 ```
+
+## Документування схеми
+
+Схеми підтримують синтаксис документування типів та окремих полів
+
+```
+# describes the registered user
+type User {
+  # unique username 
+  username: String!,
+  # user name and surname
+  fullname: String
+}
+```
