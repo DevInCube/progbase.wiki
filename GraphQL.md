@@ -127,7 +127,9 @@ type User {
 const resolveFunctions = {
     Query: {
 	user(_, __, ctx) {
-		return (ctx.user) ? Promise.resolve(ctx.user) : Promise.reject({"message": "Requires authentication"});
+		return ctx.user 
+                    ? Promise.resolve(ctx.user) 
+                    : Promise.reject({"message": "Requires authentication"});
 	},
       //...
     }
