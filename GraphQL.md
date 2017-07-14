@@ -136,3 +136,9 @@ const resolveFunctions = {
     // ...
 }
 ```
+
+Для виконання авторизованого запиту можна використати __Postman__ та виконати запит:
+
+```
+http://localhost:3000/graphql?query={user{username,fullname}}
+```
