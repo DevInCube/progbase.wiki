@@ -156,3 +156,100 @@ type User {
   fullname: String
 }
 ```
+
+## Опис типу-перечислення у схемі
+
+```
+enum UserRole {
+  guest
+  student
+  assistant
+  teacher
+}
+```
+
+## Винесення схеми у окремий файл
+
+```js
+const fs = require('fs');
+// import graphql-tools
+const graphql_tools = require('graphql-tools');
+// we’ll define our resolver functions in the next section
+const resolvers = require('./graphql-resolvers');
+
+const typeDefs = fs.readFileSync('./schema.gql').toString();
+
+module.exports = graphql_tools.makeExecutableSchema({
+  typeDefs: typeDefs,
+  resolvers,
+});
+```
+
+Файл схеми (`schema.gql`, для підсвітки синтаксису у VSCode можна встановити відповідне розширення): 
+
+```gql
+enum UserRole {
+  guest
+  student
+  assistant
+  teacher
+}
+
+# describes the registered user
+type User {
+  # unique username 
+  username: String!
+  role: UserRole!
+  # user name and surname
+  fullname: String
+  email: String
+  student_id: Int
+  group: Group
+  commits: [Commit]
+}
+
+type Group {
+	id: String!
+	name: String!
+}
+
+type Commit {
+	user: User
+	module: Module
+	task: String!
+	updtime: String!
+	checktime: String
+	score: Float
+	comment: String
+}
+
+# educational course
+type Course {
+  id: String!
+  name: String!
+  # custom course description
+  description: String
+  # course credit modules
+  modules: [Module]
+}
+
+# course credit module within one semester
+type Module {
+  id: String!
+  name: String!
+  # custom module description
+  description: String
+  semester: Int!
+  # number of module credits
+  credits: Int
+  course: Course
+}
+
+type Query {
+  user: User
+  courses: [Course]
+  modules: [Module]
+  groups: [Group]
+  group(id: String!): Group
+}
+```
