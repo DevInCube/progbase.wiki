@@ -1,0 +1,8 @@
+* [Як правильно зареєструватися на сайті?](/help/register)
+* [Як налаштувати відправлення рішень задань з BitBucket?](/help/hooks/bitbucket)
+* [Інструкція по виконанню завдань](/help/task)
+* [Інструкція по виконанню лабораторних робіт](/help/lab)
+* [Встановлення та налаштування редактора Visual Studio Code](/help/ide/vscode)
+* [Встановлення та використання бібліотеки libprogbase](/help/libprogbase)
+* [Отримання повідомлень від сайту Progbase через бота Telegram](/help/services/telegrambot)
+* [Інтеграція з сайтом через Progbase API v1](/help/api/v1)
