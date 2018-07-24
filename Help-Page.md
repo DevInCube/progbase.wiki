@@ -1,5 +1,5 @@
 * [Як правильно зареєструватися на сайті?](/help/register)
-* [Як налаштувати відправлення рішень задань з BitBucket?](/help/hooks/bitbucket)
+* [Як налаштувати відправлення рішень задань з BitBucket?](/documents/external/Progbase-integration-with-BitBucket-WebHooks)
 * [Інструкція по виконанню завдань](/help/task)
 * [Інструкція по виконанню лабораторних робіт](/help/lab)
 * [Встановлення та налаштування редактора Visual Studio Code](/help/ide/vscode)
