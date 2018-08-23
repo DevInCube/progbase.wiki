@@ -14,7 +14,7 @@ Telegram можна встановити як додаток на смартфо
 Це дозволить прив'язати акаунт *Telegram* до акаунта сайту Progbase. Бота можуть використовувати лише студенти Progbase.
   ![Profile][profile-edit]
 1. Знайти у *Telegram* бота з іменем `ProgbaseBot` і підключити його.  
-  ![Result][bot-sample]
+    <img src="https://raw.githubusercontent.com/wiki/PublicHadyniak/progbase/images/progbasebot.jpg" width="400">
 
 Якщо бот повідомляє Вас про те, що користувача із таким іменем не знайдено, переконайтеся, що Ви попередньо заповнили поле із Telegram іменем на [сторінці профілю Progbase][profile].
 
