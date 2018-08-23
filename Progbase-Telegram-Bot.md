@@ -20,4 +20,4 @@ Telegram можна встановити як додаток на смартфо
 
 [profile]: https://progbase.herokuapp.com/profile
 [bot-sample]: https://raw.githubusercontent.com/wiki/PublicHadyniak/progbase/images/progbasebot.jpg
-[profile-edit]: https://raw.githubusercontent.com/wiki/PublicHadyniak/progbase/images/profile_telegram.jpg
+[profile-edit]: https://raw.githubusercontent.com/wiki/PublicHadyniak/progbase/images/profile_telegram.png
