@@ -11,7 +11,7 @@
 1. Зареєстуватись в [Telegram](https://telegram.org) та встановити `username` профіля.  
 Telegram можна встановити як додаток на смартфон, персональний комп'ютер, або використовувати [веб-версію](https://web.telegram.org) у браузері.
 1. На сайті Progbase на [сторінці профілю][profile] внести у поле `username` вашого профіля в *Telegram*.  
-Це дозволить прив'язати акаунт *Telegram* до акаунта сайту Progbase. Бота можуть використовувати лише студенти Progbase.  
+    Це дозволить прив'язати акаунт *Telegram* до акаунта сайту Progbase. Бота можуть використовувати лише студенти Progbase.  
     ![Profile][profile-edit]
 1. Знайти у *Telegram* бота з іменем `ProgbaseBot` і підключити його.  
     <img src="https://raw.githubusercontent.com/wiki/PublicHadyniak/progbase/images/progbasebot.jpg" width="400">
