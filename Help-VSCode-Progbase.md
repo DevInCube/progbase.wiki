@@ -30,7 +30,7 @@
 	    "version": "2.0.0",
 	    "tasks": [
 	        {
-	            "taskName": "Build C",
+	            "label": "Build C",
 	            "type": "shell",
 	            "command": "gcc main.c -o a.out -g -Wall -Werror -std=c11",
 	            "group": {
