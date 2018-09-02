@@ -15,7 +15,8 @@
     #include <stdio.h>
     
     int main() {
-        printf("Success!\r\n");
+        puts("Success!");
+        getchar();
         return 0;
     }
     ```
@@ -39,7 +40,8 @@
 	    ]
 	}
 	```
+1. Нажміть `F7` і у директорії проекту створиться файл `a.out`
 1. Нажміть `F5` оберіть опцію, у якій є строка `C++`. У автоматично створеному файлі `launch.json` у строці `enter program name, for example ${workspaceRoot}/a.out` видаліть підстроку `enter program name, for example `.
-1. Нажміть `F7`, а після успішного завершення (у директорії проекту створиться файл `a.out`) нажміть `F5`.
+1. Нажміть `F5` і відкриється нове вікно терміналу, у якому ви побачите вивід вашої програми.
 
 [code-download]: https://code.visualstudio.com/docs/?dv=linux64_deb
