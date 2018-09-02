@@ -22,7 +22,7 @@
     ```
 1. Зайдіть у `File->Preferences->Keyboard Shortcuts` і введіть у пошукове поле `Run Build Task` та встановіть клавішу цієї опції на значення `F7`
 1. Нажміть `F7` і оберіть опцію створення налаштування для збірки програми, потім опцію `Others`. Створиться файл `tasks.json`, у який внесіть даний текст:
-    ```
+    ```json
     {
 	    // See https://go.microsoft.com/fwlink/?LinkId=733558
 	    // for the documentation about the tasks.json format
@@ -40,8 +40,8 @@
 	    ]
 	}
 	```
-1. Нажміть `F7` і у директорії проекту створиться файл `a.out`
+1. Нажміть `F7` ще раз і у директорії проекту створиться файл `a.out`
 1. Нажміть `F5` оберіть опцію, у якій є строка `C++`. У автоматично створеному файлі `launch.json` у строці `enter program name, for example ${workspaceRoot}/a.out` видаліть підстроку `enter program name, for example `.
-1. Нажміть `F5` і відкриється нове вікно терміналу, у якому ви побачите вивід вашої програми.
+1. Нажміть `F5` ще раз і відкриється нове вікно терміналу, у якому ви побачите вивід вашої програми.
 
 [code-download]: https://code.visualstudio.com/docs/?dv=linux64_deb
