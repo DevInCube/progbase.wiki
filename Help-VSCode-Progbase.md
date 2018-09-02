@@ -24,8 +24,6 @@
 1. Нажміть `F7` і оберіть опцію створення налаштування для збірки програми, потім опцію `Others`. Створиться файл `tasks.json`, у який внесіть даний текст:
     ```json
     {
-	    // See https://go.microsoft.com/fwlink/?LinkId=733558
-	    // for the documentation about the tasks.json format
 	    "version": "2.0.0",
 	    "tasks": [
 	        {
