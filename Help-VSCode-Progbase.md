@@ -1,10 +1,8 @@
 ## Встановлення Visual Studio Code 
 
-1. [Скачати архів Visual Studio Code для Linux](http://go.microsoft.com/fwlink/?LinkID=534108)
-1. Розархівувати вміст архіву у директорію `~/apps/VSCode-linux-x64/`
-1. Створити _symlink_ на програму за допомогою команди `sudo ln -s ~/apps/VSCode-linux-x64/code /usr/bin/code`
+[Завантажити з офіційного сайту][code-download] і встановити через Ubuntu Software.
 
-Тепер програма буде доступна з будь-якого місця у терміналі за допомогою команди `code`.
+Програма буде доступна у терміналі за допомогою команди `code`.
 
 ## Встановлення розширень для роботи із мовою С
 
@@ -43,3 +41,5 @@
 	```
 1. Нажміть `F5` оберіть опцію, у якій є строка `C++`. У автоматично створеному файлі `launch.json` у строці `enter program name, for example ${workspaceRoot}/a.out` видаліть підстроку `enter program name, for example `.
 1. Нажміть `F7`, а після успішного завершення (у директорії проекту створиться файл `a.out`) нажміть `F5`.
+
+[code-download]: https://code.visualstudio.com/docs/?dv=linux64_deb
