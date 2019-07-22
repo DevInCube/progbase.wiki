@@ -1,5 +1,5 @@
 * [Як правильно зареєструватися на сайті?](/help/register)
-* [Як налаштувати відправлення рішень задань з BitBucket?](/documents/external/Progbase-integration-with-BitBucket-WebHooks)
+* [Як налаштувати відправлення рішень завдань з BitBucket?](/documents/external/Progbase-integration-with-BitBucket-WebHooks)
 * [Встановлення та налаштування редактора Visual Studio Code](/help/ide/vscode)
 * [Встановлення та використання бібліотеки libprogbase](/help/libprogbase)
 * [Отримання повідомлень від сайту Progbase через бота Telegram](/documents/external/Progbase-Telegram-Bot)
