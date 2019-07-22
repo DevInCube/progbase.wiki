@@ -10,6 +10,7 @@
 Наступним кроком є налаштування взаємодії між BitBucket та Progbase: 
 1. У розділі `Settings -> User and group access` додайте у режимі `ADMIN` користувача __`phadyniak`__ (профіль викладача).
 1. У розділі `Settings -> Webhooks` створіть новий __webhook__ із назвою __`Progbase`__ та URL посиланням __`https://progbase.herokuapp.com/hooks/bitbucket`__
+1. Перейдіть до створеного Webhook i включіть історію комітів кнопкою `Enable History`
 
 ## Завдання кредитних модулів Progbase, що виконуються через BitBucket репозиторій
 
