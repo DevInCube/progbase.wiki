@@ -3,4 +3,3 @@
 * [Встановлення та налаштування редактора Visual Studio Code](/help/ide/vscode)
 * [Встановлення та використання бібліотеки libprogbase](/help/libprogbase)
 * [Отримання повідомлень від сайту Progbase через бота Telegram](/documents/external/Progbase-Telegram-Bot)
-* [Інтеграція з сайтом через Progbase API v1](/documents/external/Progbase-REST-API-v1)
