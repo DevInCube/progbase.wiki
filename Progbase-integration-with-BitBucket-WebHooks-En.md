@@ -11,6 +11,27 @@ The next step is to setup interaction between BitBucket and Progbase:
 2. In `Settings -> Webhooks` create a new __webhook__ with name __`Progbase`__ and URL link __`https://progbase.herokuapp.com/hooks/bitbucket`__
 3. Go to the created Webhook and click `Enable History`
 
+## Tasks to do perform in BitBucket repository
+
+Now all changes to your BitBucket repository will be processed with Progbase website. Progbase handles all directories inside `labs` and `tasks` root directories of you repository. Any such directory should have a name that corresponds to task identifier. You can check the task commit and check process with task [progbase/git][progbase/git].
+
+## Local repository
+
+1. Install [`git`][git-install] application on your local computer.
+1. Create a directory for all your educational projects (e.g. `projects`). Change terminal directory to it.
+1. Clone your remote repository into your local repository with `git clone` command.
+1. Change directory to the newly created repository folder (`projects/progbase') and create a new file named `.gitignore`. This file will list all file extensions that will not be sent to your remote repository. The contents of this file depends on programming language and development environment of the credit module. [Example][c-gitignore] for `progbase` module.
+1. Create directory `labs` in repository root directory and add empty file named `index` into it.
+
+## Local repository changes synchronization with the remote repository
+
+1. Save all your local repository changes with commands:
+    - `git add -A`
+    - `git commit -m "MESSAGE"` but use some actual changes description text instead of `MESSAGE`
+1. Synchronize local and remote repositories with command:  
+    `git push origin master`
+1. If you got to your BitBucket repository webpage, you should see there a new  `labs` directory
+
 [git-install]: https://git-scm.com/downloads
 [c-gitignore]: https://raw.githubusercontent.com/github/gitignore/master/C.gitignore
 [bb]: https://bitbucket.org
