@@ -20,7 +20,7 @@ Now all changes to your BitBucket repository will be processed with Progbase web
 1. Install [`git`][git-install] application on your local computer.
 1. Create a directory for all your educational projects (e.g. `projects`). Change terminal directory to it.
 1. Clone your remote repository into your local repository with `git clone` command.
-1. Change directory to the newly created repository folder (`projects/progbase') and create a new file named `.gitignore`. This file will list all file extensions that will not be sent to your remote repository. The contents of this file depends on programming language and development environment of the credit module. [Example][c-gitignore] for `progbase` module.
+1. Change directory to the newly created repository folder (`projects/progbase`) and create a new file named `.gitignore`. This file will list all file extensions that will not be sent to your remote repository. The contents of this file depends on programming language and development environment of the credit module. [Example][c-gitignore] for `progbase` module.
 1. Create directory `labs` in repository root directory and add empty file named `index` into it.
 
 ## Local repository changes synchronization with the remote repository
