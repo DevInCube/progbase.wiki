@@ -1,5 +1,6 @@
 * [How to sign up properly](/help/register?lang=en)
 * [How to setup task solutions from BitBucket](/documents/external/Progbase-integration-with-BitBucket-WebHooks-En)
+* [How to setup notifications from Progbase with Telegram bot](/documents/external/Progbase-Telegram-Bot)
+* [How to do labs](/documents/name/help-labs-en)
 * [How to install and setup Visual Studio Code](/help/ide/vscode?lang=en)
 * [Install and use libprogbase C library](/help/libprogbase?lang=en)
-* [How to setup notifications from Progbase with Telegram bot](/documents/external/Progbase-Telegram-Bot)
