@@ -4,8 +4,6 @@
 
 Програма буде доступна у терміналі за допомогою команди `code`.
 
-Запустіть програму і перейдіть до розширень (`Extensions`, `Ctrl+Shift+X`) і встановіть розширення:
-- C/C++
-- C/C++ Advanced Lint.
+Запустіть програму і перейдіть до розширень (`Extensions`, `Ctrl+Shift+X`) і встановіть розширення для вашої мови програмування.
 
 [code-download]: https://code.visualstudio.com/docs/?dv=linux64_deb
